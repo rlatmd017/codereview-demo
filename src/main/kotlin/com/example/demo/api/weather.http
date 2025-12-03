@@ -1,0 +1,4 @@
+### Get Weather by location
+GET localhost:8080/api/weather/current?location=대한민국서울
+Content-Type: Application/json
+X-User-Key: iamtnearuser
